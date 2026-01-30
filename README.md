@@ -1,0 +1,1 @@
+Developed a machine learning model to predict wine quality based on physicochemical properties such as acidity, alcohol content, pH, sulphates, and sugar levels. The model includes data preprocessing, feature analysis, and training using supervised learning algorithms to accurately classify or score wine quality, helping in quality control and decision-making in the wine industry
